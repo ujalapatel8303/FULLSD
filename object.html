@@ -14,9 +14,11 @@
             age: 20,
             grade: "A"
         };
-        document.write("Name: "+student.name+"<br>");
-        document.write("Age: "+student.age+"<br>");
-        document.write("Grade: "+student.grade+"<br>");
+        document.write(JSON.stringify(student)+"<br>");
+        for(let x in student){
+            document.write(x+":"+student[x]+"<br>");
+        }
+        
     </script>
 </body>
 </html>
