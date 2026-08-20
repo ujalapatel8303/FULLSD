@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+<body>
+    <script>
+        const student={
+            name:"ujala",
+            branch:"cse ds",
+            rollno: 1234,
+            fee:100000
+        };
+        // document.write(student.name);
+        // document.write(student.branch);
+        // document.write(student.rollno);
+        // document.write(student.fee);
+        let {name,branch}=student;
+        document.write(name+" "+"<br>"+ branch);
+    </script>
+</body>
+</html>
