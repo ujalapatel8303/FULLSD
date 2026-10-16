@@ -1,4 +1,4 @@
-import React from 'react'
+import React ,{useState,useEffect} from 'react'
 
 const App = () => {
   const [formData, setFormData] = useState({
@@ -6,6 +6,9 @@ const App = () => {
     email: '',
     password: ''
   });
+useEffect(() => {
+    console.log('Form data changed:', formData);
+  }, [formData]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -17,6 +20,7 @@ const App = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    alert("registration successful");
     console.log(formData);
   };
 
