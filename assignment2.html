@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let students = [
+    {
+        name: "Ujala",
+        branch: "CSE",
+        fee: 85000,
+        roll: 101
+    },
+    {
+        name: "Rahul",
+        branch: "ECE",
+        fee: 80000,
+        roll: 102
+    },
+    {
+        name: "Priya",
+        branch: "CSE",
+        fee: 85000,
+        roll: 103
+    },
+    {
+        name: "Aman",
+        branch: "IT",
+        fee: 82000,
+        roll: 104
+    },
+    {
+        name: "Neha",
+        branch: "CSE",
+        fee: 85000,
+        roll: 105
+    }
+];
+
+
+let branchToSearch = prompt("enter the branch name to search for students(cse,ece,it)");
+let result = students.filter(function(student) {
+    return student.branch.toLowerCase() === branchToSearch.toLowerCase();
+});
+let output = result.map(function(student) {
+    return `Name: ${student.name}\nBranch: ${student.branch}\nFee: ${student.fee}\nRoll No: ${student.roll}`;
+});
+if (output.length > 0) {
+    alert(output.join("\n\n"));
+} else {
+    alert("No student found in this branch.");
+}
+    </script>
+</body>
+</html>

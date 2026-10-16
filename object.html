@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        //create object
+        const student = {
+            name: "John",
+            age: 20,
+            grade: "A"
+        };
+        document.write(JSON.stringify(student)+"<br>");
+        for(let x in student){
+            document.write(x+":"+student[x]+"<br>");
+        }
+        
+    </script>
+</body>
+</html>
